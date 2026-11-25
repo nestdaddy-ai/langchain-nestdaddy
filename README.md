@@ -10,7 +10,7 @@ reading for LangChain agents and RAG pipelines, from [NestDaddy](https://nestdad
 
 ```bash
 pip install -U langchain-nestdaddy
-export NESTDADDY_API_KEY="your-key"   # every plan starts with 7 days free: https://nestdaddy.com/mcp
+export NESTDADDY_API_KEY="your-key"   # 7-day free trial: https://nestdaddy.com/mcp
 ```
 
 Step-by-step guide with agent and RAG examples:
