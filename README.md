@@ -6,7 +6,7 @@
 reading for LangChain agents and RAG pipelines, from [NestDaddy](https://nestdaddy.com)'s own index.
 
 [![PyPI](https://img.shields.io/pypi/v/langchain-nestdaddy)](https://pypi.org/project/langchain-nestdaddy/)
-[![tests](https://github.com/nestdaddy/langchain-nestdaddy/actions/workflows/tests.yml/badge.svg)](https://github.com/nestdaddy/langchain-nestdaddy/actions/workflows/tests.yml)
+[![tests](https://github.com/nestdaddy-ai/langchain-nestdaddy/actions/workflows/tests.yml/badge.svg)](https://github.com/nestdaddy-ai/langchain-nestdaddy/actions/workflows/tests.yml)
 
 ```bash
 pip install -U langchain-nestdaddy
@@ -106,4 +106,4 @@ MIT licensed.
 
 ## Support
 
-Questions, ideas, or something you built? Open an issue at https://github.com/nestdaddy/langchain-nestdaddy/issues or email support@nestdaddy.com.
+Questions, ideas, or something you built? Open an issue at https://github.com/nestdaddy-ai/langchain-nestdaddy/issues or email support@nestdaddy.com.
