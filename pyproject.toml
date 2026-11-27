@@ -39,8 +39,8 @@ test = [
 
 [project.urls]
 Homepage = "https://nestdaddy.com/mcp"
-Documentation = "https://github.com/nestdaddy/langchain-nestdaddy#readme"
-Source = "https://github.com/nestdaddy/langchain-nestdaddy"
+Documentation = "https://github.com/nestdaddy-ai/langchain-nestdaddy#readme"
+Source = "https://github.com/nestdaddy-ai/langchain-nestdaddy"
 "API reference" = "https://nestdaddy.com/apis"
 
 [tool.hatch.build.targets.wheel]
